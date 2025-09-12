@@ -1266,7 +1266,15 @@ Also It should be a current stable version, not an outdated version. For example
 ### [I-13] Insufficient test coverage; raise to => 90% for reliability and maintainability
 
 **Description:** The current test suite does not provide sufficient coverage. Critical paths (accounting, refund/selection flows, access control, and failure modes) are under-tested. This reduces confidence in refactors and increases the chance of undiscovered bugs reaching production. Current test coverage: <br>
-![Test Coverage](image.png)
+╭------------------------------+----------------+----------------+----------------+---------------╮
+| File                         | % Lines        | % Statements   | % Branches     | % Funcs       |
++=================================================================================================+
+| script/DeployPuppyRaffle.sol | 0.00% (0/4)    | 0.00% (0/4)    | 100.00% (0/0)  | 0.00% (0/1)   |
+|------------------------------+----------------+----------------+----------------+---------------|
+| src/PuppyRaffle.sol          | 84.21% (64/76) | 84.88% (73/86) | 69.23% (18/26) | 80.00% (8/10) |
+|------------------------------+----------------+----------------+----------------+---------------|
+| Total                        | 80.00% (64/80) | 81.11% (73/90) | 69.23% (18/26) | 72.73% (8/11) |
+╰------------------------------+----------------+----------------+----------------+---------------╯
 
 
 ## Gas 
