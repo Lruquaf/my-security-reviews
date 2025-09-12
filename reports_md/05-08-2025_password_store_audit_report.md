@@ -1,7 +1,7 @@
----
-title: PasswordStore Audit Report
+<!-- ---
+title: Puppy Raffle Audit Report
 author: Lruquaf
-date: August 5, 2025
+date: September 12, 2025
 header-includes:
   - \usepackage{titling}
   - \usepackage{graphicx}
@@ -14,7 +14,7 @@ header-includes:
         \includegraphics[width=0.5\textwidth]{logo.pdf} 
     \end{figure}
     \vspace*{2cm}
-    {\Huge\bfseries PasswordStore Audit Report\par}
+    {\Huge\bfseries Puppy Raffle Audit Report\par}
     \vspace{1cm}
     {\Large Version 1.0\par}
     \vspace{2cm}
@@ -23,7 +23,22 @@ header-includes:
     {\large \today\par}
 \end{titlepage}
 
-\maketitle
+\maketitle -->
+
+
+<div align="center">
+
+<img src="logo.png" alt="Logo" width="220">
+
+# Puppy Raffle Audit Report
+
+**Version 1.0**  
+*Lruquaf*  
+September 11, 2025
+
+---
+
+</div>
 
 <!-- Your report starts here! -->
 
