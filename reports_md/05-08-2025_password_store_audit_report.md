@@ -30,11 +30,11 @@ header-includes:
 
 <img src="logo.png" alt="Logo" width="220">
 
-# Puppy Raffle Audit Report
+# Password Store Audit Report
 
 **Version 1.0**  
 *Lruquaf*  
-September 11, 2025
+August 5, 2025
 
 ---
 
